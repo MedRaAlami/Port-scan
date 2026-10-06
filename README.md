@@ -29,7 +29,7 @@ Concurrency is implemented using ThreadPoolExecutor to improve performance.
 Clone the repository:
 
 ```bash
-git clone github.com/MedRaAlami/Port-scan/blob/main/portscanner.py
+git clone github.com/MedRaAlami/Port-scan.git
 cd port-scanner
 ```
 
