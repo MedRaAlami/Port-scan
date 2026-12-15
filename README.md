@@ -29,8 +29,9 @@ Concurrency is implemented using ThreadPoolExecutor to improve performance.
 Clone the repository:
 
 ```bash
-git clone github.com/MedRaAlami/Port-scan.git
-cd port-scanner
+git clone https://github.com/MedRaAlami/Port-scan.git
+cd Port-scan
+python portscanner.py --help
 ```
 
 No external dependencies are required. The script uses only Python standard libraries.
